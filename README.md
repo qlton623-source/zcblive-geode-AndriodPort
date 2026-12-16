@@ -32,4 +32,12 @@ Join the Discord server for support, clickpacks, video sharing, ...
 - **Geode SDK**: `5.11.2`
 - **Minimum Android OS**: Android 6.0 (API level 23, enforced by Geode SDK 5.11.2)
 - **Overlay control**: Tap the draggable `ZCB` button on screen (or press `1` on a hardware keyboard) to toggle the menu.
+Credits
 
+Original project: ZCB Live by "Zeo" (https://github.com/zeozeozeo)
+
+This project is an Android port based on Zeo's original ZCB Live. Credit for the original mod, its concepts, and underlying work belongs to the original creator.
+
+this is a unofficial port of the mod which I made for fun as someone just learning to make geode mods
+
+Huge thanks to Zeo for creating ZCB Live!
